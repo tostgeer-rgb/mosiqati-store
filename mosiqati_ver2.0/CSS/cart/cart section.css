@@ -1,0 +1,73 @@
+
+/* ======================================================== */
+/* 4. تنسيق فورم السلة (Main Content & Shipping Form) */
+/* ======================================================== */
+
+.info-form {
+    background: #ffffff;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); 
+    border: 1px solid #f8f8f8;
+    transition: all 0.4s ease;
+    direction: rtl;
+}
+
+.info-form h2 {
+    text-align: center;
+    color: #2b1f1d;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.info-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.info-form input:not([type="submit"]) {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #eee;
+    border-radius: 12px; 
+    background-color: #f9f9f9;
+    font-size: 15px;
+    box-sizing: border-box; 
+    transition: all 0.3s ease;
+}
+
+.info-form input:not([type="submit"]):focus {
+    border-color: #ed784d;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(237, 120, 77, 0.2);
+}
+
+.info-form input[type="submit"] {
+    background: linear-gradient(135deg, #b87f4a, #ed784d);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    margin-top: 15px;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 12px;
+    transition: transform 0.2s, filter 0.3s;
+}
+
+.info-form input[type="submit"]:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}

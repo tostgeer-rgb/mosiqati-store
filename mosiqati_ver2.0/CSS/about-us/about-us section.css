@@ -1,0 +1,293 @@
+
+/* ======================================================== */
+/* 👋 تنسيق صندوق الترحيب العلوي (Welcoming Section) 👋 */
+/* ======================================================== */
+
+.welcoming {
+    max-width: 1200px;
+    margin: 40px auto 10px auto; /* مسافات مدروسة تفصله عن الهيدر وعن الصورة الكبيرة */
+    padding: 20px 40px;
+    text-align: center;
+    direction: rtl; /* توجيه النص من اليمين لليسار */
+    
+    /* متوافق مع حركة الانبثاق والظهور التدريجي السلس للنصوص */
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUpWelcome 1s ease forwards;
+}
+
+.welcoming h2 {
+    font-size: 26px;
+    color: #2b1f1d; /* لون بني غامق فخم متناسق مع ألوان الموقع */
+    line-height: 1.6;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* حركة أنيميشن خاصة لظهور الترحيب تلقائياً عند فتح الصفحة */
+@keyframes fadeInUpWelcome {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ======================================================== */
+/* 4. تأثيرات الظهور المفاجئ وقسم الصور الكبيرة (Reveal Layout) */
+/* ======================================================== */
+
+.reveal-box {
+    position: relative;
+    width: 100%;
+    height: 600px; /* جعل الصورة تمتد بطول فخم ومميز */
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    
+    /* 🌟 الحالة الابتدائية: الصورة مختفية تماماً ومزاحة للأسفل 🌟 */
+    opacity: 0;
+    transform: translateY(80px); /* إزاحة لأسفل بمقدار 80 بكسل */
+    
+    /* صانع النعومة عند التغيير */
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.8s ease;
+}
+
+.reveal-box.active {
+    opacity: 1; /* ظهور كامل للعين */
+    transform: translateY(0); /* العودة لمكانها الأصلي بسرعة ونعومة */
+}
+
+.image-map {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px; /* مسافة أمان بين كل صورة وصورة */
+    padding: 40px 20px;
+    
+}
+
+.image-map img {
+    width: 50%;
+    height: 100%;
+    object-fit: contain; 
+}
+.men{
+    border: 2px black solid ;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+
+
+/* ======================================================== */
+/* 🛡️ 5. تنسيق منطقة الضمانات والمميزات (Features Bar) 🛡️ */
+/* ======================================================== */
+
+.features-bar-section {
+    max-width: 1200px;
+    margin: 30px auto 50px auto; /* أبعاد موزونة تفصلها عن الصورة الكبيرة وعن المنتجات */
+    padding: 25px 20px;
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    direction: rtl; /* توجيه الكلمات من اليمين لليسار */
+    
+    /* متطلبات كود الجافا سكريبت للظهور المفاجئ بنعومة */
+    opacity: 0;
+    transform: translateY(40px);
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.8s ease;
+    height: 50px;
+}
+
+.features-bar-section.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.features-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* لجعل الصناديق تترتب فوق بعضها في الشاشات الصغيرة تلقائياً */
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    min-width: 260px;
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(237, 120, 77, 0.1); /* لون خلفية شفاف مشتق من لون الهيدر البرتقالي */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #ed784d; /* اللون البرتقالي لهيدر موقعك بالملي */
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover .feature-icon {
+    background-color: #ed784d;
+    color: #ffffff;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.feature-text h4 {
+    font-size: 16px;
+    color: #000000;
+    margin: 0 0 4px 0;
+    font-weight: bold;
+}
+
+.feature-text p {
+    font-size: 13px;
+    color: #666666;
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+/* ======================================================== */
+/* 🛒 6. تنسيق قسم بطاقات المنتجات (Products Grid) 🛒 */
+/* ======================================================== */
+
+.products-section {
+    padding: 60px 40px;
+    direction: rtl;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products-title {
+    text-align: center;
+    margin-bottom: 40px;
+    transition: all 0.8s ease; /* متوافق مع تأثير الظهور */
+    height: 900px;
+}
+
+.products-title h2 {
+    font-size: 30px;
+    color: #000000;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.products-title p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.products-title img{
+    width: 60%;
+    height: auto;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* أربع بطاقات تتوزع تلقائياً */
+    gap: 25px;
+    width: 100%;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    border-color: #ed784d; /* يتحول البوردر للون الهيدر البرتقالي عند الهوفر */
+}
+
+.product-img-container {
+    width: 100%;
+    height: 180px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    background-color: #fcfcfc;
+}
+
+.product-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img-container img {
+    transform: scale(1.06); /* زووم خفيف جداً على الصورة عند الهوفر */
+}
+
+.product-card h3 {
+    font-size: 18px;
+    color: #000000;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.product-price {
+    font-size: 16px;
+    color: #b87f4a; /* لون بني خشبي دافئ متناسق */
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.go-to-store-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #f5f5f5;
+    color: #000000;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .go-to-store-btn {
+    background-color: #ed784d; /* نفس لون الهيدر الأصلي */
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(237, 120, 77, 0.2);
+}
+
+.go-to-store-btn i {
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .go-to-store-btn i {
+    transform: translateX(-4px);
+    color: #ffffff !important;
+}
+
+.about-mosiqati{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}

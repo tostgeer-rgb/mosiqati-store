@@ -1,0 +1,85 @@
+
+/* ======================================================== */
+/* 4. تنسيق نموذج الاتصال (Contact Form) */
+/* ======================================================== */
+
+.info-form {
+    background: #ffffff;
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08); 
+    border: 1px solid #f0f0f0;
+    transition: all 0.4s ease;
+    direction: rtl;
+}
+
+.info-form h2 {
+    text-align: center;
+    color: #2b1f1d;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.info-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444444;
+}
+
+.info-form input, 
+.info-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #eeeeee;
+    border-radius: 12px; 
+    background-color: #f9f9f9;
+    font-size: 15px;
+    box-sizing: border-box; 
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.info-form textarea {
+    resize: none;
+    min-height: 110px;
+}
+
+.info-form input:focus,
+.info-form textarea:focus {
+    border-color: #ed784d;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(237, 120, 77, 0.2);
+}
+
+.info-form input[type="submit"] {
+    background: linear-gradient(135deg, #b87f4a, #ed784d);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: transform 0.2s, filter 0.3s;
+}
+
+.info-form input[type="submit"]:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+

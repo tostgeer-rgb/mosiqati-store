@@ -1,0 +1,104 @@
+
+/* ======================================================== */
+/* 7. تنسيق الفوتر (Footer Styles) */
+/* ======================================================== */
+
+footer {
+    background: linear-gradient(135deg, #2b1f1d, #b87f4a); 
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+    direction: rtl;
+    margin-top: 60px; 
+    border-top: 3px solid #ed784d; 
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h2, 
+.footer-section h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer-section h2 i {
+    color: #ed784d; 
+}
+
+.footer-section p {
+    color: #e0e0e0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section.links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section.links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section.links ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-section.links ul li a:hover {
+    color: #ed784d; 
+    padding-right: 5px; 
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ed784d;
+    transform: translateY(-3px);
+}
+
+.contact-email {
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+.contact-email i {
+    color: #ed784d;
+    margin-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 13px;
+    color: #cccccc;
+}

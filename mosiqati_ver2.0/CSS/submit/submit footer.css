@@ -1,0 +1,185 @@
+
+/* ======================================================== */
+/* <footer> 5. تنسيق الفوتر (Footer Styles) */
+/* ======================================================== */
+
+footer {
+    background: linear-gradient(135deg, #2b1f1d, #b87f4a); 
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+    direction: rtl;
+    margin-top: 60px; 
+    border-top: 3px solid #ed784d; 
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h2, 
+.footer-section h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer-section h2 i {
+    color: #ed784d; 
+}
+
+.footer-section p {
+    color: #e0e0e0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* تنسيق الروابط */
+.footer-section.links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section.links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section.links ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-section.links ul li a:hover {
+    color: #ed784d; 
+    padding-right: 5px; 
+}
+
+/* تنسيق أيقونات السوشيال ميديا */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ed784d;
+    transform: translateY(-3px);
+}
+
+.contact-email {
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+.contact-email i {
+    color: #ed784d;
+    margin-left: 5px;
+}
+
+/* الجزء السفلي للحقوق */
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 13px;
+    color: #cccccc;
+}
+
+
+/* ======================================================== */
+/* 🎯 تنسيق تظليل زر الصفحة الحالية النشطة (Active Page) 🎯 */
+/* ======================================================== */
+
+button.active-page {
+    background-color: rgb(255, 255, 255) !important; 
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2); 
+    transform: scale(1.05); 
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+button.active-page i {
+    color: #000000 !important; 
+}
+
+
+/* ======================================================== */
+/* 🌓 6. مجمّع الوضع الداكن الخاص بالصفحة (Dark Theme) 🌓 */
+/* ======================================================== */
+
+body.dark-active {
+    background-color: #1a1a1a !important; 
+    color: #ffffff; 
+}
+
+body.dark-active header {
+    background: linear-gradient(135deg, #2b2522, #381509) !important; 
+}
+
+body.dark-active .today-audio {
+    background-color: #000000 !important; 
+    border-color: #333333 !important;     
+}
+
+body.dark-active .settings {
+    background-color: #444444 !important; 
+}
+
+body.dark-active header h1,
+body.dark-active header h5,
+body.dark-active header button i,
+body.dark-active .today-audio .zoom-btn i {
+    color: #ffffff !important; 
+    mix-blend-mode: difference; 
+}
+
+body.dark-active footer {
+    background: linear-gradient(135deg, #0f0c0b, #211512) !important;
+    border-top-color: #381509 !important;
+}
+
+body.dark-active .footer-section.links ul li a:hover,
+body.dark-active .social-icons a:hover {
+    color: #b87f4a !important; 
+}
+
+body.dark-active button.active-page {
+    background-color: rgba(255, 255, 255, 0.2) !important; 
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-active button.active-page i {
+    color: #ffffff !important; 
+}
+
+/* دعم صندوق النجاح في الوضع الداكن */
+body.dark-active .h1h1 {
+    background-color: #242424 !important;
+    border-color: #381509 !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-active .h1h1 h1 {
+    color: #ffffff !important;
+}
